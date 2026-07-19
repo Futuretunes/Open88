@@ -76,3 +76,4 @@ Notes:
 | Date | Change |
 |---|---|
 | 2026-07-19 | Initial audit: findings A-01…A-12, remediation list, structure recommendation. |
+| 2026-07-19 | Remediation applied (same day, follow-up session): A-01 — `LICENSE-PENDING.md` interim notice (final licensing remains RFC-0010); A-02 — `README.md` created; A-03/A-04 — editorial annotation added to FAR-001 header (naming map + terminology), terminology note in README. RFC-0002 drafted (Proposed), carrying the A-08/A-09/A-11 items as in-scope. Findings text above left unmodified as the point-in-time record. |

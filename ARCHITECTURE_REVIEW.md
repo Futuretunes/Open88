@@ -8,6 +8,11 @@
 | **Status** | For discussion. Nothing in this document is frozen. Nothing in the project is frozen. |
 | **Scope** | The Open88 charter, vision, and proposed four-layer architecture as presented at Day Zero |
 
+> **Editorial annotation — added 2026-07-19, after this review was written** (repository audit findings A-03/A-04; the original text below is unmodified). This document is advisory. Where it differs from `spec/O88-SCOPE-001.md`, SCOPE-001 governs (its §10.1). Two reading notes:
+>
+> 1. **Standards naming.** The planned standards named here were renamed in SCOPE-001 §6. Mapping: O88-M1 → O88-MECH · O88-M2 → O88-MECH (apertures) · O88-E1 → O88-LINK · O88-E2 → O88-MODULE · O88-E3 (power) → absorbed into O88-LINK/O88-MODULE (*absorption not yet formally settled — flagged for those RFCs*) · O88-E4 → O88-PEDAL · O88-P1 → O88-AIM · O88-P2 → O88-EVENT · O88-C1 → O88-CONFIG · O88-F1 → O88-UPDATE · O88-T1 → O88-CONFORM · O88-V1 → O88-VERSION · O88-R1 → O88-REG.
+> 2. **Terminology.** "Adapter" and "Keybed Protocol" in this document read as **AIM (Action Interface Module)** and **AIM interface** per SCOPE-001 §1.4.
+
 ---
 
 ## 0. Executive Summary
